@@ -12,13 +12,12 @@ Ridvay Security Review is an automated security analysis tool that integrates wi
 - **Severity Levels**: Categorizes findings (Critical, High, Medium, Low) to help you prioritize fixes.
 - **Actionable Feedback**: Provides clear explanations and suggested fixes for each finding.
 
-## Seeing It In Action
+## View in Action (Pull Requests)
 
-To see the tool in action:
+To see the tool in action, navigate to the **[Pull Requests](https://github.com/ridvay-ai/security-review-showcase/pulls)** tab. 
 
-1.  **Navigate to the [Pull Requests](https://github.com/ridvay-ai/security-review-showcase/pulls) tab.**
-2.  Look for PRs labeled with "Security Analysis" or "Vulnerability Demo".
-3.  In the PR "Files changed" view, you will see automated comments from the Ridvay Security bot highlighting potential security issues.
+Currently, you can check the **[vulnerability-demo](https://github.com/ridvay-ai/security-review-showcase/pull/new/vulnerability-demo)** branch by opening a new PR.
+
 
 ## Project Structure
 
